@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071438">
+    <title>Portfolio créatif — Design UI/UX</title>
+    <link rel="stylesheet" href="sytleacceuil.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#accueil" aria-label="Portfolio, accueil">Portfolio<span>.</span></a>
+        <nav class="main-nav" aria-label="Navigation principale">
+            <a class="active" href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Activer le thème clair">☾</button>
+    </header>
+
+    <main>
+        <section class="hero section-wrap" id="accueil">
+            <div class="hero-copy">
+                <p class="eyebrow">Portfolio créatif <span></span></p>
+                <h1 class="animated-heading typewriter-title" aria-label="Zakari Abdou Yasmina">
+                    <span class="typing-line typing-name" aria-hidden="true"></span>
+                    <span class="typing-line typing-accent" aria-hidden="true"></span>
+                </h1>
+                <p class="intro role-copy" aria-label="Développeuse multiplateforme &amp; créatrice de sites web.">
+                    <span class="role-line" aria-hidden="true"></span>
+                    <span class="role-line" aria-hidden="true"></span>
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="cv-recrutement.pdf" download>Télécharger mon CV <span>↓</span></a>
+                    <a class="button button-outline" href="#contact"><span class="play-icon">▶</span> Me contacter</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-aura"></div>
+                <div class="circuit-lines" aria-hidden="true"></div>
+                <img class="hero-portrait" src="portrait-transparent.png" alt="Portrait de Zakari Abdou Yasmina">
+            </div>
+        </section>
+        <section class="about-section" id="apropos" aria-labelledby="about-heading">
+            <div class="about-heading">
+                <p class="about-eyebrow">Mon parcours</p>
+                <h2 id="about-heading">À propos</h2>
+            </div>
+            <div class="about-copy">
+                <p>Je suis Yasmina Zakari Abdou, développeuse front-end et étudiante en troisième année de licence en génie logiciel à l’ESCEP-Niger.</p>
+                <p>Passionnée par le développement et le design graphique, je crée des sites web avec HTML, CSS, JavaScript et WordPress.</p>
+                <p>Je conçois aussi des interfaces web et mobiles, notamment avec Flutter.</p>
+                <p>Avec Photoshop et Illustrator, je réalise des logos, des affiches et des supports visuels.</p>
+            </div>
+        </section>
+        <section class="services-section" id="services" aria-labelledby="services-heading">
+            <header class="services-header">
+                <p class="services-eyebrow">Mes services</p>
+                <h2 id="services-heading">Ce que je propose</h2>
+            </header>
+            <div class="services-grid">
+                <article class="service-card">
+                    <span class="service-number" aria-hidden="true">01</span>
+                    <svg class="service-illustration" viewBox="0 0 220 96" aria-hidden="true" focusable="false">
+                        <rect x="28" y="10" width="164" height="76" rx="9" fill="#101f35" stroke="#38c9e6" stroke-width="1.5"/>
+                        <path d="M29 30h162" stroke="#35516d" stroke-width="1.5"/>
+                        <circle cx="42" cy="20" r="3" fill="#62d9eb"/>
+                        <circle cx="53" cy="20" r="3" fill="#397da1"/>
+                        <circle cx="64" cy="20" r="3" fill="#294968"/>
+                        <rect x="42" y="41" width="52" height="31" rx="4" fill="#173c5a"/>
+                        <path d="M47 64l13-12 8 7 8-8 13 14" fill="none" stroke="#45bee9" stroke-width="2"/>
+                        <rect x="106" y="42" width="68" height="6" rx="3" fill="#66d9ed"/>
+                        <rect x="106" y="54" width="58" height="4" rx="2" fill="#6c829c"/>
+                        <rect x="106" y="63" width="48" height="4" rx="2" fill="#6c829c"/>
+                    </svg>
+                    <h3>Création de site web</h3>
+                </article>
+                <article class="service-card">
+                    <span class="service-number" aria-hidden="true">02</span>
+                    <svg class="service-illustration" viewBox="0 0 220 96" aria-hidden="true" focusable="false">
+                        <rect x="18" y="12" width="104" height="72" rx="8" fill="#101f35" stroke="#38c9e6" stroke-width="1.5"/>
+                        <path d="M19 30h102" stroke="#35516d" stroke-width="1.5"/>
+                        <circle cx="31" cy="21" r="3" fill="#62d9eb"/>
+                        <circle cx="42" cy="21" r="3" fill="#397da1"/>
+                        <text x="39" y="58" fill="#66d9ed" font-family="Manrope, sans-serif" font-size="17" font-weight="700">PHP</text>
+                        <path d="M123 48h17" stroke="#45bee9" stroke-width="2"/>
+                        <path d="M136 43l6 5-6 5" fill="none" stroke="#45bee9" stroke-width="2"/>
+                        <ellipse cx="176" cy="28" rx="24" ry="9" fill="#17415c" stroke="#66d9ed" stroke-width="1.5"/>
+                        <path d="M152 28v37c0 5 11 9 24 9s24-4 24-9V28" fill="#12314a" stroke="#66d9ed" stroke-width="1.5"/>
+                        <path d="M152 40c0 5 11 9 24 9s24-4 24-9M152 53c0 5 11 9 24 9s24-4 24-9" fill="none" stroke="#45bee9" stroke-width="1.5"/>
+                    </svg>
+                    <h3>Création de site dynamique avec back-end PHP et base de données MySQL</h3>
+                </article>
+                <article class="service-card">
+                    <span class="service-number" aria-hidden="true">03</span>
+                    <svg class="service-illustration" viewBox="0 0 220 96" aria-hidden="true" focusable="false">
+                        <rect x="77" y="5" width="66" height="86" rx="5" fill="#14243c" stroke="#45bee9" stroke-width="1.5"/>
+                        <circle cx="123" cy="28" r="12" fill="#f3a768"/>
+                        <path d="M82 69l19-24 13 15 8-9 16 18v17H82z" fill="#176782"/>
+                        <path d="M82 72l18-15 13 12 10-7 15 12v8H82z" fill="#31bfd5"/>
+                        <rect x="89" y="16" width="25" height="3" rx="1.5" fill="#d9e8f5"/>
+                        <rect x="89" y="81" width="38" height="3" rx="1.5" fill="#a5bdd2"/>
+                    </svg>
+                    <h3>Création d’affiche</h3>
+                </article>
+                <article class="service-card">
+                    <span class="service-number" aria-hidden="true">04</span>
+                    <svg class="service-illustration" viewBox="0 0 220 96" aria-hidden="true" focusable="false">
+                        <circle cx="110" cy="48" r="34" fill="#10243a" stroke="#315675" stroke-width="1.5"/>
+                        <circle cx="110" cy="48" r="25" fill="none" stroke="#45bee9" stroke-width="2"/>
+                        <path d="M110 25l7 15 17 2-12 11 3 17-15-8-15 8 3-17-12-11 17-2z" fill="#36c8e3"/>
+                        <circle cx="110" cy="48" r="7" fill="#10243a"/>
+                    </svg>
+                    <h3>Création de logo</h3>
+                </article>
+                <article class="service-card">
+                    <span class="service-number" aria-hidden="true">05</span>
+                    <svg class="service-illustration" viewBox="0 0 220 96" aria-hidden="true" focusable="false">
+                        <rect x="74" y="5" width="72" height="86" rx="6" fill="#14243c" stroke="#45bee9" stroke-width="1.5"/>
+                        <circle cx="95" cy="29" r="10" fill="#40bfdc"/>
+                        <path d="M80 54c2-9 8-13 15-13s13 4 15 13" fill="#205273"/>
+                        <rect x="116" y="22" width="20" height="4" rx="2" fill="#dce8f5"/>
+                        <rect x="116" y="31" width="16" height="3" rx="1.5" fill="#7e93a9"/>
+                        <rect x="83" y="63" width="53" height="4" rx="2" fill="#54cbe3"/>
+                        <rect x="83" y="72" width="45" height="3" rx="1.5" fill="#7e93a9"/>
+                        <rect x="83" y="80" width="49" height="3" rx="1.5" fill="#7e93a9"/>
+                    </svg>
+                    <h3>Création de CV avec Photoshop</h3>
+                </article>
+                <article class="service-card">
+                    <span class="service-number" aria-hidden="true">06</span>
+                    <svg class="service-illustration" viewBox="0 0 220 96" aria-hidden="true" focusable="false">
+                        <rect x="16" y="16" width="126" height="64" rx="7" fill="#101f35" stroke="#45bee9" stroke-width="1.5"/>
+                        <path d="M17 31h124" stroke="#35516d" stroke-width="1.5"/>
+                        <circle cx="28" cy="24" r="2.5" fill="#62d9eb"/>
+                        <rect x="27" y="41" width="35" height="29" rx="4" fill="#1b4967"/>
+                        <rect x="70" y="42" width="58" height="5" rx="2.5" fill="#54cbe3"/>
+                        <rect x="70" y="52" width="46" height="3" rx="1.5" fill="#7e93a9"/>
+                        <rect x="70" y="60" width="51" height="3" rx="1.5" fill="#7e93a9"/>
+                        <rect x="157" y="6" width="39" height="84" rx="8" fill="#101f35" stroke="#66d9ed" stroke-width="1.5"/>
+                        <rect x="162" y="17" width="29" height="52" rx="4" fill="#183750"/>
+                        <circle cx="176.5" cy="78" r="3" fill="#45bee9"/>
+                    </svg>
+                    <h3>Création d’interfaces d’applications web et mobiles</h3>
+                </article>
+                <article class="service-card">
+                    <span class="service-number" aria-hidden="true">07</span>
+                    <svg class="service-illustration" viewBox="0 0 220 96" aria-hidden="true" focusable="false">
+                        <rect x="22" y="15" width="56" height="27" rx="6" fill="#132841" stroke="#45bee9" stroke-width="1.5"/>
+                        <rect x="22" y="55" width="56" height="27" rx="6" fill="#132841" stroke="#45bee9" stroke-width="1.5"/>
+                        <rect x="142" y="35" width="56" height="27" rx="6" fill="#17415c" stroke="#66d9ed" stroke-width="1.5"/>
+                        <path d="M78 28h23v20h20M78 68h23V48" fill="none" stroke="#5784a3" stroke-width="2"/>
+                        <path d="M121 43l6 5-6 5" fill="none" stroke="#66d9ed" stroke-width="2"/>
+                        <circle cx="36" cy="28.5" r="4" fill="#66d9ed"/>
+                        <path d="M45 27h23M45 32h17" stroke="#91a9bf" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="36" cy="68.5" r="4" fill="#45bee9"/>
+                        <path d="M45 67h23M45 72h17" stroke="#91a9bf" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M154 45h32M154 51h24" stroke="#d7e8f4" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <h3>Analyse et conception des systèmes d'information</h3>
+                </article>
+            </div>
+        </section>
+        <section class="projects-section" id="projets" aria-labelledby="projects-heading">
+            <header class="projects-header">
+                <p class="projects-eyebrow">Portfolio</p>
+                <h2 id="projects-heading">Quelques réalisations</h2>
+                <p class="projects-category">Site web</p>
+            </header>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="allodocteur-preview.png" alt="Page d’accueil du site AlloDocteur Niger">
+                    </div>
+                    <div class="project-content">
+                        <h3>AllôDocteur</h3>
+                        <p class="project-description">AlloDocteur Niger est un service de santé innovant qui a pour mission de faciliter l'accès aux soins médicaux en rapprochant les professionnels de santé des populations.</p>
+                        <p class="project-description">Grâce à son service de consultation médicale à domicile, AlloDocteur permet aux patients de bénéficier d'une prise en charge médicale directement chez eux, partout à Niamey.</p>
+                        <a class="project-visit-link" href="https://allôdocteur.com" target="_blank" rel="noopener noreferrer">Visiter le site <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="dora-preview.png" alt="Capture d’écran du site de la boutique Dora">
+                    </div>
+                    <div class="project-content">
+                        <h3>Dora</h3>
+                        <p class="project-description">Maquette de boutique en ligne de la marque Dora.</p>
+                        <a class="project-visit-link" aria-disabled="true" tabindex="-1">Visiter le site <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="projects-section posters-section" id="affiches" aria-labelledby="posters-heading">
+            <header class="projects-header">
+                <p class="projects-eyebrow">Design graphique</p>
+                <h2 id="posters-heading">Affiches</h2>
+            </header>
+            <div class="posters-grid">
+                <figure class="poster-card">
+                    <img src="banière.jfif" alt="Bannière promotionnelle">
+                </figure>
+                <figure class="poster-card">
+                    <img src="roro.jpg" alt="Affiche Roro">
+                </figure>
+                <figure class="poster-card">
+                    <img src="aff.jpeg" alt="Affiche promotionnelle">
+                </figure>
+            </div>
+        </section>
+        <section class="projects-section logos-section" id="logos" aria-labelledby="logos-heading">
+            <header class="projects-header">
+                <p class="projects-eyebrow">Design graphique</p>
+                <h2 id="logos-heading">Logos</h2>
+            </header>
+            <div class="logos-grid">
+                <figure class="logo-card">
+                    <img src="logopatisserie.jpg" alt="Logo de pâtisserie">
+                </figure>
+                <figure class="logo-card">
+                    <img class="logo-solea" src="soléa2.jpg" alt="Logo Soléa">
+                </figure>
+            </div>
+        </section>
+        <section class="projects-section contact-section" id="contact" aria-labelledby="contact-heading">
+            <header class="projects-header">
+                <p class="projects-eyebrow">Restons en contact</p>
+                <h2 id="contact-heading">Me contacter</h2>
+            </header>
+            <address class="contact-grid">
+                <a class="contact-card" href="tel:+22798333415">
+                    <span class="contact-icon"><img src="appel-telephonique.png" alt=""></span>
+                    <span class="contact-details">
+                        <span class="contact-label">Téléphone</span>
+                        <strong>98333415</strong>
+                    </span>
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="contact-card" href="mailto:yasminazakari55@gmail.com">
+                    <span class="contact-icon"><img src="email.png" alt=""></span>
+                    <span class="contact-details">
+                        <span class="contact-label">E-mail</span>
+                        <strong>yasminazakari55@gmail.com</strong>
+                    </span>
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="contact-card" href="https://wa.me/22790218759" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon"><img src="whatsapp.png" alt=""></span>
+                    <span class="contact-details">
+                        <span class="contact-label">WhatsApp</span>
+                        <strong>90218759</strong>
+                    </span>
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+            </address>
+        </section>
+    </main>
+    <script>
+        const themeToggle = document.querySelector(".theme-toggle");
+        const titleLines = [
+            { element: document.querySelector(".typing-name"), text: "Zakari Abdou" },
+            { element: document.querySelector(".typing-accent"), text: "Yasmina" }
+        ];
+        const roleLines = [
+            { element: document.querySelector(".role-line:first-child"), text: "Développeuse multiplateforme &" },
+            { element: document.querySelector(".role-line:last-child"), text: "créatrice de sites web." }
+        ];
+
+        themeToggle.addEventListener("click", () => {
+            const isLight = document.body.classList.toggle("light-theme");
+            themeToggle.textContent = isLight ? "☀" : "☾";
+            themeToggle.setAttribute("aria-label", isLight ? "Activer le thème sombre" : "Activer le thème clair");
+        });
+
+        const wait = (duration) => new Promise((resolve) => setTimeout(resolve, duration));
+
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            [...titleLines, ...roleLines].forEach(({ element, text }) => {
+                element.textContent = text;
+            });
+        } else {
+            const animateText = async (lines, typeSpeed, eraseSpeed, pause, resetPause) => {
+                while (true) {
+                    for (const { element, text } of lines) {
+                        element.classList.remove("is-complete");
+                        element.classList.add("is-active");
+                        for (const character of text) {
+                            element.textContent += character;
+                            await wait(typeSpeed);
+                        }
+                        element.classList.remove("is-active");
+                        element.classList.add("is-complete");
+                    }
+                    await wait(pause);
+                    for (const { element } of [...lines].reverse()) {
+                        element.classList.remove("is-complete");
+                        element.classList.add("is-active");
+                        while (element.textContent.length > 0) {
+                            element.textContent = element.textContent.slice(0, -1);
+                            await wait(eraseSpeed);
+                        }
+                        element.classList.remove("is-active");
+                    }
+                    await wait(resetPause);
+                }
+            };
+
+            animateText(titleLines, 150, 70, 1400, 450);
+            setTimeout(() => animateText(roleLines, 42, 26, 3200, 500), 650);
+        }
+    </script>
+</body>
+</html>
